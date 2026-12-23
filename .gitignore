@@ -8,3 +8,6 @@ v2/_preview.txt
 
 # 舊版本機資料檔，含聯絡人、報酬與報名表連結，不要進 git
 jobs_db.json
+
+# 本機測試檔，曾寫入後台網址，不要進 git
+scratch/
