@@ -5,3 +5,6 @@ __pycache__/
 # v2：這兩個含通行碼／個資，絕對不要進 git
 v2/settings.json
 v2/_preview.txt
+
+# 舊版本機資料檔，含聯絡人、報酬與報名表連結，不要進 git
+jobs_db.json
